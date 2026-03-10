@@ -1,0 +1,68 @@
+version: "3.9"
+
+services:
+  # ─── Cortex Proxy ──────────────────────────────────────────────────
+  cortex:
+    build: .
+    container_name: cortex
+    ports:
+      - "11435:11435"
+    volumes:
+      - cortex-data:/var/lib/cortex
+      - ./cortex.toml:/etc/cortex/cortex.toml:ro
+    environment:
+      - CORTEX_DATA_DIR=/var/lib/cortex
+      - RUST_LOG=cortex=info
+    depends_on:
+      ollama:
+        condition: service_started
+    restart: unless-stopped
+    networks:
+      - cortex-net
+
+  # ─── Ollama Backend ────────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    # Uncomment for GPU support:
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+    restart: unless-stopped
+    networks:
+      - cortex-net
+
+  # ─── Open WebUI (optional frontend) ───────────────────────────────
+  # Connects to Cortex instead of Ollama directly,
+  # getting infinite memory for free.
+  webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: cortex-webui
+    ports:
+      - "3000:8080"
+    environment:
+      - OLLAMA_BASE_URL=http://cortex:11435  # Point to Cortex!
+    volumes:
+      - webui-data:/app/backend/data
+    depends_on:
+      - cortex
+    restart: unless-stopped
+    networks:
+      - cortex-net
+
+volumes:
+  cortex-data:
+  ollama-models:
+  webui-data:
+
+networks:
+  cortex-net:
+    driver: bridge

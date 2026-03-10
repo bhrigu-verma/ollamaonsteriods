@@ -1,0 +1,14 @@
+/Users/bhriguverma/ollamaonsteriods/target/release/deps/serde-32a6e8b391948ddc.d: /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bhriguverma/ollamaonsteriods/target/release/build/serde-7b1a84b810f86a2d/out/private.rs
+
+/Users/bhriguverma/ollamaonsteriods/target/release/deps/libserde-32a6e8b391948ddc.rlib: /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bhriguverma/ollamaonsteriods/target/release/build/serde-7b1a84b810f86a2d/out/private.rs
+
+/Users/bhriguverma/ollamaonsteriods/target/release/deps/libserde-32a6e8b391948ddc.rmeta: /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/bhriguverma/ollamaonsteriods/target/release/build/serde-7b1a84b810f86a2d/out/private.rs
+
+/Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/bhriguverma/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/bhriguverma/ollamaonsteriods/target/release/build/serde-7b1a84b810f86a2d/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/bhriguverma/ollamaonsteriods/target/release/build/serde-7b1a84b810f86a2d/out

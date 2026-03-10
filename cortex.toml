@@ -1,0 +1,58 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# Cortex Configuration
+# The Infinite Memory Runtime for Local LLMs
+# ═══════════════════════════════════════════════════════════════════════════
+
+[server]
+host = "127.0.0.1"
+port = 11435
+
+[backend]
+# Your Ollama instance URL
+ollama_url = "http://localhost:11434"
+# Uncomment for additional backends:
+# openai_compatible_url = "http://localhost:8080"
+# openai_api_key = ""
+
+[memory]
+# Token usage threshold (0-1) at which to trigger summarization.
+# At 0.70, summaries are generated when context reaches 70% of model's window.
+summarize_at = 0.70
+
+# Model to use for summarization tasks (should be fast & good at compression)
+# Leave empty to use the same model as the request
+# summarize_model = "qwen2.5:7b"
+
+# Maximum number of facts to inject into context per request
+max_facts_per_request = 10
+
+# Memory decay rate (0 = never decay, 1 = aggressive decay)
+decay_rate = 0.05
+
+# Memory tier configuration (token budgets)
+[memory.tiers]
+working_memory_tokens = 2048    # Raw recent messages
+short_term_tokens = 4096        # Compressed short-term summaries
+session_summary_tokens = 2048   # Session-level summaries
+max_long_term_facts = 10000     # Maximum stored facts
+
+[router]
+# Default model used when no specific routing applies
+default_model = "llama3.2:3b"
+
+# Specialized models per task type (optional)
+# code_model = "qwen2.5-coder:7b"
+# creative_model = "llama3.2:latest"
+# analysis_model = "qwen2.5:14b"
+# fast_model = "qwen2.5:3b"
+
+[quality]
+# Enable self-correction: if a response scores below min_confidence,
+# Cortex asks the LLM to review and improve its answer
+self_correction = false
+
+# Minimum confidence score (0-1) before triggering correction
+min_confidence = 0.6
+
+# Maximum correction attempts before giving up
+max_retries = 1

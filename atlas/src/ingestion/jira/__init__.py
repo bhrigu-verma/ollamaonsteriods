@@ -1,0 +1,1 @@
+"""Jira ingestion sub-package."""

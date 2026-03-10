@@ -1,0 +1,1 @@
+"""GitHub ingestion sub-package."""
